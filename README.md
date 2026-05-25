@@ -1,0 +1,1 @@
+# osato-igaming-journalist
